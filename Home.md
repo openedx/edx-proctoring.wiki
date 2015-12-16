@@ -1,3 +1,3 @@
 Welcome to the edx-proctoring wiki!
 
-[Release-Process] Release Process
+link:https://github.com/edx/edx-proctoring/wiki/Release-Process[Release Process]
